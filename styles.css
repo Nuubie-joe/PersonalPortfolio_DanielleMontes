@@ -1,0 +1,764 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#ffffff;
+    color:#111;
+    line-height:1.6;
+}
+
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    border-bottom:1px solid #e6e6e6;
+    z-index:1000;
+    transition:background-color 0.3s ease;
+}
+header:hover{
+    background-color:#2e332b;
+    
+}
+
+nav{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    padding:28px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:18px;
+    letter-spacing:3px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-size:15px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#666;
+}
+
+
+.ProfSec{
+    min-height:100vh;
+    width:100%;
+    margin:auto;
+    background-color:#8d9a8a;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+
+    padding-top:150px;
+}
+
+.subtitle{
+    letter-spacing:4px;
+    color:#ffffff;
+    font-size:12px;
+    margin-bottom:30px;
+    margin-left:100px;
+}
+
+.ProfSec h1{
+    font-size:6rem;
+    font-weight:600;
+    line-height:.95;
+    margin-bottom:40px;
+    margin-left:100px;
+}
+
+.ProfSec span{
+    font-weight:800;
+}
+
+.description{
+    font-size:22px;
+    color:#ffffff;
+    max-width:550px;
+    line-height:1.8;
+    margin-left:100px;
+}
+
+.profile-image img{
+    width:420px;
+    height:550px;
+    margin-right:100px;
+    object-fit:cover;
+    filter:grayscale(100%);
+    transition:.5s;
+}
+
+.profile-image img:hover{
+    filter:grayscale(0%);
+}
+
+
+.EdSec {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 25px;
+    padding: 50px;
+    background:#2e332b;
+}
+
+.EdSec h2 {
+    grid-column: 1 / 3;
+    text-align: center;
+    font-size: 55px;
+    font-weight: 600px;
+    color:#fff;
+    margin-top: 60px;
+
+}
+
+.box1,
+.box2,
+.box3,
+.box4 {
+    overflow: hidden;
+}
+
+
+.box1 input[type="image"],
+.box2 input[type="image"],
+.box3 input[type="image"],
+.box4 input[type="image"] {
+    width: 60%;
+    height: 300px;
+    object-fit: contain;
+    margin: 0;
+    margin-left: 150px;
+    display: block;
+    background: #d6d0c3;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+
+.box1 input[type="image"]:hover,
+.box2 input[type="image"]:hover,
+.box3 input[type="image"]:hover,
+.box4 input[type="image"]:hover {
+    transform: scale(1.03);
+}
+
+
+.EdSec p {
+    margin: 6px 0;
+    text-align: center;
+    color: #fff;
+}
+
+#skills {
+    padding: 50px;
+    background: #c4a36a;
+   
+}
+
+#skills h2 {
+    text-align: center;
+    margin-bottom: 60px;
+    margin-top: 60px;
+    font-size: 55px;
+}
+
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 90px;
+    max-width: 900px;
+    margin-left:190px;
+    text-align: center;
+}
+
+.SkillSec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.SkillSec img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+    
+}
+
+.SkillSec img:hover{
+    transform: scale(1.03);
+}
+
+.SkillSec p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.soft-skills {
+    margin-top: 50px;
+    text-align: center;
+}
+
+
+.soft-skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.soft-skill {
+    width: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.soft-skill img {
+    height: 160px;
+    width: 160x;
+    margin-top: 100px;
+    object-fit: contain;
+    transition: transfrom 0.3s ease;
+}
+
+.soft-skill img:hover{
+    transform: scale(1.03);
+}
+
+
+.soft-skill p {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.HobSec {
+    background: #6b6f5f;
+    padding: 80px 50px;
+}
+
+.HobSec h2 {
+    text-align: center;
+    font-size: 55px;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+
+.HobSec .content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.HobSec ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.title {
+    font-size: 25px;
+    font-weight: 600;
+    font-style: italic;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+.category {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.category:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.category input[type="image"] {
+    width: 110px;
+    height: 110px;
+    margin: 0;
+
+    object-fit: cover;
+    border-radius: 8px;
+
+    transition: transform 0.3s ease;
+}
+
+.category input[type="image"]:hover {
+    transform: scale(1.08);
+}
+
+.GoalSec {
+    width: 100%;
+    background-color: #d6d0c3;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    padding: 50px 80px;
+    box-sizing: border-box;
+}
+
+.GoalSec h2 {
+    font-size: 55px;
+    margin: 0;
+}
+
+.goal-image {
+    flex: 1;
+    text-align: center;
+}
+
+.goal-image img {
+    width: 420px;
+    height: 550px;
+    object-fit: cover;
+
+    filter: grayscale(100%);
+    transition: .5s;
+}
+
+.goal-image img:hover {
+    filter: grayscale(0%);
+}
+
+.goal-text {
+    flex: 1;
+    font-size: 30px;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.ConSec {
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.ConSec h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.ConSec p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-icons img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: translateY(-5px);
+}
+
+.copyright {
+    background-color: #000;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    color:#fff;
+}
+
+@media (max-width: 1024px) {
+
+    nav {
+        width: 90%;
+        padding: 20px 0;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .ProfSec {
+        gap: 30px;
+        padding: 130px 50px 60px;
+    }
+
+    .subtitle,
+    .ProfSec h1,
+    .description {
+        margin-left: 0;
+    }
+
+    .ProfSec h1 {
+        font-size: 4rem;
+    }
+
+    .description {
+        font-size: 18px;
+    }
+
+    .profile-image img {
+        width: 350px;
+        height: 450px;
+        margin-right: 0;
+    }
+
+    .EdSec {
+        padding: 50px 30px;
+        gap: 30px 20px;
+    }
+
+    .box1 input[type="image"],
+    .box2 input[type="image"],
+    .box3 input[type="image"],
+    .box4 input[type="image"] {
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    .GoalSec {
+        padding: 50px;
+    }
+
+    .goal-image img {
+        width: 350px;
+        height: 450px;
+    }
+
+    .goal-text {
+        font-size: 24px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .ProfSec {
+        min-height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 180px 25px 60px;
+        gap: 40px;
+    }
+
+    .subtitle {
+        margin-left: 0;
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .ProfSec h1 {
+        font-size: 3rem;
+        margin-left: 0;
+    }
+
+    .description {
+        margin-left: 0;
+        font-size: 16px;
+        max-width: 100%;
+        line-height: 1.6;
+    }
+
+    .profile-image img {
+        width: 280px;
+        height: 360px;
+        margin-right: 0;
+    }
+
+    .EdSec {
+        grid-template-columns: 1fr;
+        padding: 50px 20px;
+    }
+
+    .EdSec h2 {
+        grid-column: 1;
+        font-size: 40px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .box1 input[type="image"],
+    .box2 input[type="image"],
+    .box3 input[type="image"],
+    .box4 input[type="image"] {
+        width: 90%;
+        height: 250px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    #skills {
+        padding: 50px 20px;
+    }
+
+    #skills h2 {
+        font-size: 40px;
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 20px;
+        margin-left: 0;
+    }
+
+    .SkillSec img {
+        width: 120px;
+        height: 120px;
+    }
+
+
+    .soft-skills {
+        margin-top: 40px;
+    }
+
+    .soft-skills-container {
+        gap: 40px;
+    }
+
+    .soft-skill {
+        width: 100px;
+    }
+
+    .soft-skill img {
+        width: 120px;
+        height: 120px;
+        margin-top: 50px;
+    }
+
+    .HobSec {
+        padding: 60px 20px;
+    }
+
+    .HobSec h2 {
+        font-size: 40px;
+    }
+
+    .title {
+        font-size: 21px;
+    }
+
+    .category {
+        justify-content: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .category input[type="image"] {
+        width: 90px;
+        height: 90px;
+    }
+
+    .GoalSec {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 25px;
+    }
+
+    .goal-image img {
+        width: 280px;
+        height: 360px;
+    }
+
+    .GoalSec h2 {
+        font-size: 40px;
+    }
+
+    .goal-text {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .ConSec {
+        padding: 50px 20px;
+    }
+
+    .ConSec h2 {
+        font-size: 32px;
+    }
+
+    .ConSec p {
+        font-size: 16px;
+    }
+
+    .social-icons img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .copyright {
+        font-size: 13px;
+        padding: 15px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .ProfSec {
+        padding-top: 170px;
+    }
+
+    .ProfSec h1 {
+        font-size: 2.3rem;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .profile-image img {
+        width: 230px;
+        height: 300px;
+    }
+
+    .EdSec h2,
+    #skills h2,
+    .HobSec h2,
+    .GoalSec h2 {
+        font-size: 35px;
+    }
+
+    .box1 input[type="image"],
+    .box2 input[type="image"],
+    .box3 input[type="image"],
+    .box4 input[type="image"] {
+        width: 100%;
+        height: 200px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 10px;
+    }
+
+    .SkillSec img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .SkillSec p {
+        font-size: 14px;
+    }
+
+    .soft-skills-container {
+        gap: 25px;
+    }
+
+    .soft-skill img {
+        width: 90px;
+        height: 90px;
+        margin-top: 30px;
+    }
+
+    .category input[type="image"] {
+        width: 75px;
+        height: 75px;
+    }
+
+    .title {
+        font-size: 18px;
+    }
+
+
+    .goal-image img {
+        width: 230px;
+        height: 300px;
+    }
+
+    .goal-text {
+        font-size: 16px;
+    }
+
+    .social-icons {
+        gap: 15px;
+    }
+
+    .social-icons img {
+        width: 40px;
+        height: 40px;
+    }
+}
